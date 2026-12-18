@@ -29,6 +29,12 @@
 git clone https://github.com/Naz1anmak/claude-code-notifications.git ~/.claude/skills/claude-code-notifications
 ```
 
+Или через CLI [skills](https://skills.sh):
+
+```bash
+npx skills add Naz1anmak/claude-code-notifications -g --agent claude-code
+```
+
 В любой сессии Claude Code:
 
 ```

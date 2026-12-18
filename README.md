@@ -29,6 +29,12 @@ Out of the box the CLI is silent — if you ALT-TAB to a browser while it's work
 git clone https://github.com/Naz1anmak/claude-code-notifications.git ~/.claude/skills/claude-code-notifications
 ```
 
+Or via the [skills](https://skills.sh) CLI:
+
+```bash
+npx skills add Naz1anmak/claude-code-notifications -g --agent claude-code
+```
+
 Then in any Claude Code session, run:
 
 ```
