@@ -38,7 +38,7 @@ npx skills add Naz1anmak/claude-code-notifications -g --agent claude-code
 В любой сессии Claude Code:
 
 ```
-/skill claude-code-notifications
+/claude-code-notifications
 ```
 
 ### Первый запуск на macOS

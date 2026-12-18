@@ -38,7 +38,7 @@ npx skills add Naz1anmak/claude-code-notifications -g --agent claude-code
 Then in any Claude Code session, run:
 
 ```
-/skill claude-code-notifications
+/claude-code-notifications
 ```
 
 ### macOS first-run permission
